@@ -1,3 +1,4 @@
+<!-- Số lấy từ achievements.md mục H, sửa ở đó trước. -->
 <img src="assets/banner.jpg" width="100%" alt="See, fuse, decide, act" />
 
 <div align="center">
@@ -6,7 +7,7 @@
 
 Ho Chi Minh City, Vietnam · Looking for PhD positions (Fall 2027) in robotics
 
-I am doing research in robotics: helping robots understand what is around them, know where they are, and act safely when their surroundings change.
+I do research in robotics, helping robots perceive their surroundings, localize reliably, and act safely when conditions change.
 
 <a href="https://chisngyen.github.io"><img src="https://img.shields.io/badge/Website-111111?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <a href="https://scholar.google.com/citations?user=dyVn0zMAAAAJ&hl=en"><img src="https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" /></a>
@@ -40,9 +41,9 @@ I am doing research in robotics: helping robots understand what is around them, 
 </table>
 
 #### Research direction
-- **Perceive and localize:** robots that keep working when light, weather and surroundings change, with models light enough to run on edge devices
-- **Act:** agents that act reliably on noisy camera input (1st place in both tracks, NeurIPS 2025 Mouse vs. AI)
-- **Test:** finding the road scenarios most likely to break a self-driving car (IEEE ICST 2026)
+- **Perceive and localize:** robots that keep working when light, weather, and surroundings change, with models light enough to run on edge devices (NeurIPS 2026 Main Track, co-first)
+- **Adapt online:** reliable streaming decision trees that learn new classes online under distribution shifts (NeurIPS 2026 Main Track, co-first)
+- **Act:** agents that act reliably on corrupted camera input (NeurIPS 2025 Mouse vs. AI 1st place; NeurIPS 2026 E&D)
 - **Next:** teams of robots that learn whom to trust, and vision-language-action models for acting on what they see
 
 #### Selected papers
@@ -52,9 +53,11 @@ I am doing research in robotics: helping robots understand what is around them, 
 | **NeurIPS 2026** | [MIST: Reliable Streaming Decision Trees for Online Class-Incremental Learning via McDiarmid Bound](https://arxiv.org/abs/2605.11617) · co-first |
 | **NeurIPS 2026** | [Unlocking Compositional Generalization in Continual Few-Shot Learning](https://arxiv.org/abs/2605.11710) |
 | **NeurIPS 2026** | [Training-Free Cultural Alignment of LLMs via Persona Disagreement](https://arxiv.org/abs/2605.10843) |
+| **NeurIPS 2026 (E&D)** | Visual Robustness and Neural Alignment in a Shared Foraging Task: The Mouse vs. AI Benchmark |
+| **Interface Focus** | [Payoff Scaling Shapes Cooperation in LLM Agents across Languages](https://arxiv.org/abs/2601.19082) · Royal Society Q1 |
 | **FSE 2026** | [MEMRES: Memory-Augmented Resolver for Agentic Python Dependency Resolution](https://doi.org/10.1145/3803437.3808242) · co-first, winner |
 
-19 peer-reviewed papers in total, including a Royal Society journal article, 9 as first or co-first author. Full list on the [website](https://chisngyen.github.io/publications/).
+19 peer-reviewed papers in total, including a Royal Society journal article, 9 as first or co-first author. Selected publications on the [website](https://chisngyen.github.io/publications/).
 
 #### Stack
 <table>
