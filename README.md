@@ -42,31 +42,6 @@
 </tr>
 </table>
 
-### Research Arc
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <b>01 / See &middot; Localization</b><br />
-  Weather- and altitude-robust cross-view localization on lightweight vision backbones (<i>NeurIPS 2026 Main Track, co-first</i>) and real-flight GPS-denied UAV localization deployed on 20W Jetson Orin NX.
-</td>
-<td width="50%" valign="top">
-  <b>02 / Map &middot; 3D SLAM</b><br />
-  GNSS-free 2.5D mapping for aerial localization and multi-robot active 3D Gaussian SLAM under self-tracked pose drift.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <b>03 / Remember &middot; Embodied Memory</b><br />
-  Studying when spatial memory turns from helping into harming under drift or scene change, and estimating per-entry trust without ground truth.
-</td>
-<td width="50%" valign="top">
-  <b>04 / Act &middot; Policy Trust &amp; Adaptation</b><br />
-  Online trust-aware routing across Vision-Language-Action (VLA) policy pools, reliable streaming decision trees (<i>NeurIPS 2026 Main Track, co-first</i>), and agents acting under visual corruption (<i>NeurIPS 2025 1st Place; NeurIPS 2026 E&amp;D</i>).
-</td>
-</tr>
-</table>
-
 ### Selected Publications
 
 <table>
