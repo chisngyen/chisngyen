@@ -1,4 +1,3 @@
-<!-- Số lấy từ achievements.md mục H, sửa ở đó trước. -->
 <p align="center">
   <img src="assets/banner.jpg" width="100%" alt="See, map, remember, act" />
 </p>
@@ -8,7 +7,7 @@
   <p>
     <b>AI R&amp;D Lead @ Realtime Robotics</b> &middot;
     <b>B.S. AI @ VNUHCM University of Science</b> &middot;
-    <b>Seeking PhD (Fall 2027) in Robotics</b>
+    <b>Seeking PhD (Early 2028) in Robotics</b>
   </p>
   <p><i>Building robots that perceive, map, remember, and know whom to trust when operating conditions change.</i></p>
   <p>
@@ -25,7 +24,7 @@
 <td width="50%" valign="top">
   <h4>Now</h4>
   <ul>
-    <li><b>AI R&amp;D Lead</b>, Realtime Robotics (onboard UAV perception &amp; GPS-denied localization on Jetson Orin NX)</li>
+    <li><b>AI R&amp;D Lead</b>, Realtime Robotics (onboard UAV visual localization &amp; 2.5D mapping/SLAM on Jetson Orin NX)</li>
     <li><b>Research Member</b>, Lab for Multi-Agent &amp; Trustworthy AI, HCMUS (advised by Prof. Long Tran-Thanh &amp; Assoc. Prof. Minh-Triet Tran)</li>
     <li><b>Reviewer</b>, ACL &amp; CVPR Workshops</li>
   </ul>
