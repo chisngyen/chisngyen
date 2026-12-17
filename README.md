@@ -32,6 +32,7 @@
 <td width="50%" valign="top">
   <h4>Highlights</h4>
   <ul>
+    <li><b>Dec 2026</b> &middot; Accepted at <b>ICLR 2027</b> (co-first): <i>Wasserstein-Barycenter Parts for Robust Visual Retrieval</i></li>
     <li><b>Nov 2026</b> &middot; Accepted at <i>Interface Focus</i> (The Royal Society, Q1)</li>
     <li><b>Sep 2026</b> &middot; <b>5 papers</b> accepted at <b>NeurIPS 2026</b> (2 co-first)</li>
     <li><b>Jul 2026</b> &middot; <b>Winner</b>, FSE-AIWare 2026 Competition (ACM FSE)</li>
@@ -52,6 +53,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+  <td nowrap><b>ICLR 2027</b></td>
+  <td><b>Wasserstein-Barycenter Parts for Robust Visual Retrieval</b> <i>(co-first)</i></td>
+  <td nowrap><a href="https://openreview.net/forum?id=R1DJlJnB1W">Paper</a></td>
+</tr>
 <tr>
   <td nowrap><b>NeurIPS 2026</b></td>
   <td><b>Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery</b> <i>(co-first)</i></td>
